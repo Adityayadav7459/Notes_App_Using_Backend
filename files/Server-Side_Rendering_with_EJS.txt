@@ -1,0 +1,1 @@
+Experimented with EJS to render server-side dynamic content templates. The app maps each text file inside / files to a data, object and injects it into the UI.

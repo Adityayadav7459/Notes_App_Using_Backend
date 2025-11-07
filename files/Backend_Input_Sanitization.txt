@@ -1,0 +1,1 @@
+implemented custom sanitization to convert user- supplied titles into safe filenames. This prevents path traversal, avoids invalid character, and ensures predictable file naming.

@@ -1,0 +1,1 @@
+Implemented custom sanitization to convert user-supplied titles into safe filenames. 

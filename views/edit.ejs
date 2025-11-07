@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Edit Task</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body class="bg-gray-950 text-white">
+  <div class="max-w-2xl mx-auto p-6">
+    <h1 class="text-2xl font-bold mb-4">Edit Task</h1>
+    <form action="/edit" method="post" class="flex flex-col gap-3">
+      <input type="hidden" name="id" value="<%= id %>">
+      <label class="text-sm">Title</label>
+      <input name="title" value="<%= title %>" class="px-4 py-2 rounded bg-gray-800 outline-none" />
+      <label class="text-sm">Description</label>
+      <textarea name="description" class="px-4 py-2 rounded bg-gray-800 resize-none" rows="6"><%= description %></textarea>
+      <div class="flex gap-2">
+        <button type="submit" class="px-4 py-2 bg-green-600 rounded hover:bg-green-500 transition">Save</button>
+        <a href="/" class="px-4 py-2 bg-gray-700 rounded hover:bg-gray-600 transition">Cancel</a>
+      </div>
+    </form>
+  </div>
+</body>
+</html>
